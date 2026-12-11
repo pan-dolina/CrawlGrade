@@ -1,7 +1,7 @@
 # Release and verification
 
-Release automation builds Linux amd64/arm64, macOS amd64/arm64 and Windows
-amd64 archives, checks reproducibility, smoke-tests extracted binaries,
+Release automation builds Linux amd64/arm64, macOS amd64/arm64
+archives, checks reproducibility, smoke-tests extracted binaries,
 generates SPDX and CycloneDX SBOMs, and signs artifacts with Sigstore keyless
 signing. Actions are pinned to full commit SHAs. Publishing uses a `release`
 environment: configure required reviewers and tag restrictions in GitHub.
